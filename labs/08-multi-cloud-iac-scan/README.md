@@ -4,15 +4,15 @@
 
 | | |
 |---|---|
-| **Client** | Atlas Outdoor Retail |
+| **Client** | Trailhead Outdoor Retail |
 | **Industry** | Retail / e-commerce (M&A) |
-| **Environment** | Atlas (AWS) is acquiring a DTC brand on Azure, and their data platform is on GCP |
+| **Environment** | Trailhead (AWS) is acquiring a DTC brand on Azure, and their data platform is on GCP |
 | **Your role** | M&A security due-diligence analyst |
 | **Time** | 30–45 min |
 | **Cost** | 🟢 Free, runs locally |
 
 ## The situation
-Atlas is acquiring a smaller retailer. Before signing, the CISO wants a fast read on the target's cloud security posture from their Terraform repos. The deal team needs findings in business terms within a day.
+Trailhead is acquiring a smaller retailer. Before signing, the CISO wants a fast read on the target's cloud security posture from their Terraform repos. The deal team needs findings in business terms within a day.
 
 ## The ask
 > "How risky is their cloud, and what will it cost us to fix after close?"
