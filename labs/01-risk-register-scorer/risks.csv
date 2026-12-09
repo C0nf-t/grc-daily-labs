@@ -1,0 +1,9 @@
+id,title,asset,threat,likelihood,impact,control_effectiveness,owner
+R-001,Phishing leads to credential theft,Email / M365,External attacker,4,4,0.5,IT Security
+R-002,Unencrypted S3 bucket exposes customer data,AWS S3,Misconfiguration,3,5,0.2,Cloud Team
+R-003,Ransomware on file server,File server,Ransomware group,3,5,0.6,IT Ops
+R-004,Departed employee retains SaaS access,SaaS apps,Insider,3,3,0.3,HR / IT
+R-005,Third-party vendor breach,Payroll vendor,Supply chain,2,4,0.4,Procurement
+R-006,Unpatched VPN appliance,VPN,External attacker,4,5,0.7,Network Team
+R-007,Sensitive data pasted into public AI chatbot,Customer data,Employee misuse,4,3,0.1,Compliance
+R-008,Laptop theft without disk encryption,Endpoints,Theft,2,3,0.8,IT Ops
