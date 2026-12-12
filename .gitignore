@@ -12,3 +12,6 @@ __pycache__/
 *.tfvars
 .azure/
 gcloud/
+
+# macOS
+.DS_Store

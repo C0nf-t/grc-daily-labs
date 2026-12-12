@@ -12,7 +12,7 @@
 | **Cost** | 🟢 Free, runs locally (Python 3 standard library only) |
 
 ## The situation
-Lakeshore's NCUA examination is in 8 weeks. The last exam noted that the risk assessment was "not updated consistently." The risk register lives in a spreadsheet that the IT manager rescores from memory each quarter, and the board receives a 40-row table nobody reads.
+Lakeshore's NCUA examination is in 8 weeks. The last exam noted that the risk assessment was "not updated consistently." The risk register lives in a spreadsheet that the IT manager rescores from memory each quarter, and the board receives a long table nobody reads.
 
 ## The ask
 > "Score our risks the same way every time, and give the board a one-page picture of what matters most."
@@ -93,7 +93,7 @@ After controls are applied, residual risk falls within the organization's risk a
 </details>
 
 ## Interview talking point
-"I built a repeatable NIST 800-30 risk scoring tool for a credit union preparing for an NCUA exam, turning a 40-row spreadsheet into a one-page board heat map."
+"I built a repeatable NIST 800-30 risk scoring tool for a credit union preparing for an NCUA exam, turning the register into a one-page board heat map and a ranked list of the top risks."
 
 ## Resume bullet (edit once done)
 > Built a Python risk-scoring tool that calculates inherent and residual risk with NIST SP 800-30 methodology and generates leadership-ready heat-map reports. It replaces manual spreadsheet scoring.
